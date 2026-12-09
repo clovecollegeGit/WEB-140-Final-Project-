@@ -1,0 +1,169 @@
+:root {
+    --ccc-navy: #1a365d;
+    --ccc-navy-dark: #102442;
+    --ccc-gold: #c5a059;
+    --ccc-gold-hover: #dfb86e;
+    --ccc-light-bg: #f8f9fa;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #212529;
+}
+
+.text-navy {
+    color: var(--ccc-navy) !important;
+}
+
+.bg-navy {
+    background-color: var(--ccc-navy) !important;
+}
+
+.text-gold {
+    color: var(--ccc-gold) !important;
+}
+
+.bg-gold {
+    background-color: var(--ccc-gold) !important;
+}
+
+.btn-gold {
+    background-color: var(--ccc-gold);
+    color: var(--ccc-navy);
+    font-weight: 700;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-gold:hover,
+.btn-gold:focus {
+    background-color: var(--ccc-gold-hover);
+    color: var(--ccc-navy-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+    border-bottom: 3px solid var(--ccc-gold);
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--ccc-gold) !important;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.hero-bg {
+    background: linear-gradient(rgba(26, 54, 93, 0.9), rgba(16, 36, 66, 0.92)),
+                url('https://unsplash.com') no-repeat center center / cover;
+    border-bottom: 4px solid var(--ccc-gold);
+}
+
+#overview .card {
+    border-top-color: var(--ccc-navy) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#overview .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(26, 54, 93, 0.12) !important;
+}
+
+#credential-bar {
+    background-color: #eef4fb;
+    border-left-color: var(--ccc-navy) !important;
+    color: var(--ccc-navy);
+}
+
+.accordion-item {
+    border: 1px solid #dee2e6;
+    margin-bottom: 0.75rem;
+    border-radius: 0.5rem !important;
+    overflow: hidden;
+}
+
+.accordion-button {
+    color: var(--ccc-navy);
+    background-color: #ffffff;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--ccc-navy);
+    color: #ffffff;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    border-color: var(--ccc-gold);
+    box-shadow: 0 0 0 0.2rem rgba(197, 160, 89, 0.35);
+}
+
+.accordion-body {
+    background-color: #fcfcfc;
+    line-height: 1.6;
+}
+
+#flashcard-panel {
+    cursor: pointer;
+    border: 2px solid var(--ccc-gold) !important;
+    border-radius: 0.75rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.25s ease;
+    user-select: none;
+}
+
+#flashcard-panel:hover {
+    transform: translateY(-4px);
+    background-color: var(--ccc-navy-dark) !important;
+    box-shadow: 0 12px 24px rgba(26, 54, 93, 0.25) !important;
+}
+
+#flashcard-panel small.text-muted {
+    color: #cbd5e1 !important;
+}
+
+/* Makes the JS-injected timer readable inside the white card */
+#interactivity .card > div.text-white {
+    background-color: var(--ccc-navy);
+    display: inline-block;
+    padding: 0.4rem 1.25rem;
+    border-radius: 50rem;
+    margin: 0 auto 1rem auto;
+}
+
+#interactivity .card {
+    text-align: center;
+}
+
+.game-card {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border: 2px solid #dee2e6 !important;
+    transition: transform 0.2s ease, background-color 0.25s ease, box-shadow 0.2s ease;
+    user-select: none;
+}
+
+.game-card:hover {
+    transform: scale(1.04);
+    border-color: var(--ccc-navy) !important;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+#game-feedback {
+    min-height: 1.75rem;
+    font-size: 1.05rem;
+}
+
+footer {
+    border-top: 3px solid var(--ccc-gold);
+}
