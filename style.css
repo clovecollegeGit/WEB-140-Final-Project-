@@ -63,9 +63,17 @@ body {
     background-color: rgba(255, 255, 255, 0.08);
 }
 
+/* College Logo */
+.college-logo {
+    height: 48px;
+    width: auto;
+    max-width: 190px;
+    object-fit: contain;
+}
+
 .hero-bg {
     background: linear-gradient(rgba(26, 54, 93, 0.9), rgba(16, 36, 66, 0.92)),
-                url('https://unsplash.com') no-repeat center center / cover;
+                url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85') no-repeat center center / cover;
     border-bottom: 4px solid var(--ccc-gold);
 }
 
@@ -112,26 +120,38 @@ body {
     background-color: #fcfcfc;
     line-height: 1.6;
 }
-
 #flashcard-panel {
     cursor: pointer;
     border: 2px solid var(--ccc-gold) !important;
     border-radius: 0.75rem;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.25s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
     user-select: none;
+
+    background-image:
+        linear-gradient(rgba(16, 36, 66, 0.86),
+                        rgba(16, 36, 66, 0.92)),
+        url("images/concept-background.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 #flashcard-panel:hover {
     transform: translateY(-4px);
-    background-color: var(--ccc-navy-dark) !important;
     box-shadow: 0 12px 24px rgba(26, 54, 93, 0.25) !important;
+}
+
+#flashcard-panel:focus-visible,
+.game-card:focus-visible {
+    outline: 3px solid var(--ccc-gold);
+    outline-offset: 4px;
 }
 
 #flashcard-panel small.text-muted {
     color: #cbd5e1 !important;
 }
 
-/* Makes the JS-injected timer readable inside the white card */
 #interactivity .card > div.text-white {
     background-color: var(--ccc-navy);
     display: inline-block;
@@ -144,12 +164,17 @@ body {
     text-align: center;
 }
 
+/* Evidence Recovery Images */
 .game-card {
     cursor: pointer;
     font-weight: 700;
     font-size: 1.1rem;
     border: 2px solid #dee2e6 !important;
-    transition: transform 0.2s ease, background-color 0.25s ease, box-shadow 0.2s ease;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background-color: #ffffff;
+    min-height: 180px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
     user-select: none;
 }
 
@@ -159,6 +184,20 @@ body {
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
 }
 
+.sector-image {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    display: block;
+}
+
+.sector-label {
+    padding: 12px 5px;
+    background-color: var(--ccc-navy);
+    color: #ffffff;
+    font-weight: 700;
+}
+
 #game-feedback {
     min-height: 1.75rem;
     font-size: 1.05rem;
@@ -166,4 +205,23 @@ body {
 
 footer {
     border-top: 3px solid var(--ccc-gold);
+}
+
+@media (max-width: 576px) {
+    .college-logo {
+        height: 40px;
+    }
+
+    .sector-image {
+        height: 100px;
+    }
+
+    .game-card {
+        font-size: 0.85rem;
+        min-height: 130px;
+    }
+
+    .sector-label {
+        padding: 8px 3px;
+    }
 }
